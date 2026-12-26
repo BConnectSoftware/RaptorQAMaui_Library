@@ -1,0 +1,60 @@
+RaptorQA SDK — Software Licensing and Intellectual Property
+Copyright © 2026 BConnect Software LLC. All rights reserved.
+
+The following SDK licensing provisions are from Section 12 of the
+RaptorQA Terms of Service. The full Terms of Service are available at:
+https://raptorqa.com/terms
+
+Ownership
+
+The RaptorQA software development kits (SDKs), libraries, APIs,
+documentation, software, branding, and associated intellectual property
+are owned by BConnect Software LLC or its applicable licensors. All
+rights not expressly granted under these Terms are reserved.
+
+License Grant
+
+Subject to these Terms, BConnect Software LLC grants you a limited,
+non-exclusive, non-transferable, revocable, royalty-free license to
+download, install, integrate, and use the RaptorQA SDKs in applications
+that you develop or are authorized to maintain.
+
+You may distribute your applications containing the RaptorQA SDK as an
+integrated component, including development, testing, staging, and
+production versions of those applications.
+
+This license does not grant free access to paid RaptorQA services.
+Access to such services remains subject to applicable account,
+subscription, and payment requirements.
+
+Restrictions
+
+Except as expressly permitted by applicable law or authorized in writing
+by BConnect Software LLC, you may not:
+
+- Sell, sublicense, or redistribute the SDK as a standalone product or
+  library.
+- Modify, reverse engineer, decompile, or disassemble the SDK.
+- Remove or alter copyright, ownership, or proprietary notices.
+- Circumvent authentication, licensing, security, or service access
+  restrictions.
+- Represent the RaptorQA SDK or its intellectual property as your own.
+
+Developer Responsibilities
+
+You are responsible for the integration and use of the SDK within your
+applications, including obtaining any necessary permissions or consents
+for the collection and submission of screenshots, device information,
+application information, and other report content.
+
+Third-Party Components
+
+Third-party software and components included with or used by the SDK
+remain subject to their respective licensing terms.
+
+Warranty and Liability
+
+The SDKs are provided subject to the warranty disclaimers, limitations
+of liability, and other applicable provisions of these Terms of Service.
+
+Contact: support@raptorqa.com
