@@ -1,4 +1,4 @@
-\# RaptorQA .NET MAUI SDK
+# RaptorQA .NET MAUI SDK
 
 
 
@@ -16,31 +16,30 @@ their iOS and Android applications.
 
 
 
-\## Features
+## Features
 
 
 
-\- Native floating reporting button
+- Native floating reporting button
+- Native iOS and Android reporting interfaces
 
-\- Native iOS and Android reporting interfaces
+- Screenshot capture
 
-\- Screenshot capture
+- Device and application information
 
-\- Device and application information
+- Application and page-specific diagnostic information
 
-\- Application and page-specific diagnostic information
+- Developer-defined report content
 
-\- Developer-defined report content
+- Pass/fail reporting and issue severity
 
-\- Pass/fail reporting and issue severity
+- Integration with RaptorQA reporting services
 
-\- Integration with RaptorQA reporting services
-
-\- Microsoft Teams and Slack report delivery when configured
-
+- Microsoft Teams and Slack report delivery when configured
 
 
-\## Supported Platforms
+
+## Supported Platforms
 
 
 
@@ -64,7 +63,7 @@ iOS and Android can be configured independently.
 
 
 
-\## Installation
+## Installation
 
 
 
@@ -92,7 +91,7 @@ dotnet add package RaptorQA.SDK --version 1.0.0
 
 
 
-\## SDK Integration
+## SDK Integration
 
 
 
@@ -102,9 +101,9 @@ native platform startup code.
 
 
 
-\- Android: MainApplication
+- Android: MainApplication
 
-\- iOS: SceneDelegate
+- iOS: SceneDelegate
 
 
 
@@ -126,7 +125,7 @@ https://raptorqa.com/sdk
 
 
 
-\## Application Distribution
+## Application Distribution
 
 
 
@@ -150,21 +149,21 @@ to be disabled in production App Store applications.
 
 
 
-\## Documentation and Support
+## Documentation and Support
 
 
 
-\- Website: https://raptorqa.com
+- Website: https://raptorqa.com
 
-\- SDK Documentation: https://raptorqa.com/sdk
+- SDK Documentation: https://raptorqa.com/sdk
 
-\- Terms of Service: https://raptorqa.com/terms
+- Terms of Service: https://raptorqa.com/terms
 
-\- Support: support@raptorqa.com
+- Support: support@raptorqa.com
 
 
 
-\## License
+## License
 
 
 
@@ -172,7 +171,7 @@ RaptorQA is proprietary software.
 
 
 
-See \[LICENSE.txt](LICENSE.txt) for licensing information.
+See [LICENSE.txt](LICENSE.txt) for licensing information.
 
 
 
